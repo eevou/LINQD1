@@ -17,6 +17,7 @@ namespace LINQD01
 
                 {
                     result.Add(item);
+                    result.DefaultIfEmpty();
                 }
             }
             return result;
