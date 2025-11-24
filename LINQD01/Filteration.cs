@@ -10,13 +10,13 @@ namespace LINQD01
     {
         public static List<Employee> FilterByDelgate(List<Employee> param, Func<Employee, bool> f1)
         {
-            var result = new List<Employee>();
+           // var result = new List<Employee>();
             foreach (var item in param)
             {
                 if (f1(item))
 
                 {
-                    result.Add(item);
+                    //result.Add(item);
                     result.DefaultIfEmpty();
                 }
             }
